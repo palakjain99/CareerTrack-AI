@@ -12,7 +12,7 @@ export default function Home() {
 
       <Hero />
 
-      <section className="px-10 py-16">
+      <section className="px-4 py-12 sm:px-6 sm:py-16 md:px-10">
         <h2 className="mb-10 text-center text-3xl font-bold text-gray-900">
           Everything You Need to Build Your Career
         </h2>

@@ -1,12 +1,12 @@
 
 export default function Navbar() {
   return (
-    <nav className="flex items-center justify-between bg-white px-10 py-5 shadow-sm">
+    <nav className="flex flex-wrap items-center justify-between gap-4 bg-white px-6 py-5 shadow-sm">
       <h1 className="text-2xl font-bold text-blue-700">
         CareerTrack AI
       </h1>
 
-      <div className="flex gap-8 text-sm font-medium text-gray-900">
+      <div className="flex flex-wrap gap-5 text-sm font-medium text-gray-900">
         <a href="/">Home</a>
         <a href="/dashboard">Dashboard</a>
         <a href="/internships">Internships</a>
